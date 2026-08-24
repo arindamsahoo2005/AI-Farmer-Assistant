@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/app_background">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" android:orientation="vertical">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings" android:textStyle="bold" android:textSize="28sp" android:textColor="@color/app_text_primary"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="@string/choose_language" android:textStyle="bold" android:textSize="20sp" android:textColor="@color/app_text_primary"/>
+<Spinner android:id="@+id/spinnerLanguage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"/>
+<Button android:id="@+id/btnSaveLanguage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/save" android:layout_marginTop="18dp"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:text="@string/notifications" android:textStyle="bold" android:textSize="22sp" android:textColor="@color/app_text_primary"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/smart_notifications_desc" android:textColor="@color/app_text_secondary"/>
+<Switch android:id="@+id/switchWeatherNotifications" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/weather_notifications" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchRainAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/rain_alerts" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchStormAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/storm_alerts" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchExtremeAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/extreme_temperature_alerts" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchIrrigationAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/irrigation_reminders" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchFertilizerAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fertilizer_reminders" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchPestAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pest_alerts" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchHarvestAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/harvest_reminders" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchGovernmentNotifications" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/government_notifications" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchMandiAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/mandi_price_alerts" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchDiseaseAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/disease_alerts" android:paddingVertical="10dp"/>
+<Switch android:id="@+id/switchFarmAlerts" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/farm_task_reminders" android:paddingVertical="10dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/notification_schedule_info" android:textColor="@color/app_text_secondary"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30dp" android:text="@string/appearance" android:textStyle="bold" android:textSize="20sp" android:textColor="@color/app_text_primary"/>
+<Switch android:id="@+id/switchDarkMode" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/dark_mode" android:paddingVertical="12dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/dark_mode_desc" android:textColor="@color/app_text_secondary"/>
+</LinearLayout></ScrollView>

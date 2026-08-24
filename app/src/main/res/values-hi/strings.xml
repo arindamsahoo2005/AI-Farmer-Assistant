@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================= -->
+    <!-- App -->
+    <!-- ========================= -->
+
+    <string name="app_name">एआई किसान सहायक</string>
+
+    <!-- ========================= -->
+    <!-- Dashboard -->
+    <!-- ========================= -->
+
+    <string name="welcome">स्वागत है किसान 👋</string>
+    <string name="subtitle">सभी के लिए स्मार्ट खेती</string>
+    <string name="search_hint">फसल खोजें...</string>
+
+    <string name="crop_disease">फसल रोग</string>
+    <string name="weather">मौसम</string>
+    <string name="market_price">बाज़ार मूल्य</string>
+    <string name="ai_chat">एआई चैट</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="history">रोग इतिहास</string>
+
+    <!-- ========================= -->
+    <!-- Settings -->
+    <!-- ========================= -->
+
+    <string name="choose_language">भाषा चुनें</string>
+    <string name="save">सहेजें</string>
+
+    <!-- ========================= -->
+    <!-- Weather -->
+    <!-- ========================= -->
+
+    <string name="city">शहर</string>
+    <string name="temperature">तापमान</string>
+    <string name="humidity">आर्द्रता</string>
+    <string name="wind_speed">हवा की गति</string>
+    <string name="condition">मौसम की स्थिति</string>
+    <string name="sunrise">सूर्योदय</string>
+    <string name="sunset">सूर्यास्त</string>
+
+    <string name="location_permission_denied">
+        स्थान अनुमति अस्वीकृत है।
+    </string>
+
+    <string name="unable_to_load_weather">
+        मौसम की जानकारी लोड नहीं की जा सकी।
+    </string>
+
+    <!-- ========================= -->
+    <!-- Disease Screen -->
+    <!-- ========================= -->
+
+    <string name="disease_title">
+        🌿 एआई किसान सहायक
+    </string>
+
+    <string name="disease_subtitle">
+        एआई आधारित फसल रोग पहचान
+    </string>
+
+    <string name="open_camera">
+        📷 कैमरा खोलें
+    </string>
+
+    <string name="choose_gallery">
+        🖼 गैलरी से चुनें
+    </string>
+
+    <string name="analyze_disease">
+        🔍 रोग का विश्लेषण करें
+    </string>
+
+    <string name="disease_detection">
+        🌿 रोग पहचान
+    </string>
+
+    <string name="disease_label">
+        रोग :
+    </string>
+
+    <string name="ai_confidence">
+        📊 एआई विश्वसनीयता
+    </string>
+
+    <string name="confidence_label">
+        विश्वसनीयता :
+    </string>
+
+    <string name="waiting_prediction">
+        भविष्यवाणी की प्रतीक्षा की जा रही है...
+    </string>
+
+    <string name="recommended_treatment">
+        💊 अनुशंसित उपचार
+    </string>
+
+    <string name="treatment_placeholder">
+        उपचार की जानकारी यहाँ दिखाई जाएगी।
+    </string>
+
+    <string name="prevention_tips">
+        🛡 रोकथाम के सुझाव
+    </string>
+
+    <string name="prevention_placeholder">
+        रोकथाम की जानकारी यहाँ दिखाई जाएगी।
+    </string>
+
+    <!-- ========================= -->
+    <!-- Common -->
+    <!-- ========================= -->
+
+    <string name="loading">लोड हो रहा है...</string>
+
+    <string name="success">सफल</string>
+
+    <string name="failed">विफल</string>
+
+    <string name="cancel">रद्द करें</string>
+
+    <string name="ok">ठीक है</string>
+
+    <string name="yes">हाँ</string>
+
+    <string name="no">नहीं</string>
+    <string name="image_captured_successfully">छवि सफलतापूर्वक कैप्चर की गई</string>
+
+    <string name="no_image_selected">कोई छवि चयनित नहीं है</string>
+    <string name="failed_to_load_ai_model">एआई मॉडल लोड नहीं हो सका</string>
+    <string name="unable_to_open_camera">कैमरा खोलने में असमर्थ।</string>
+    <string name="select_image_first">कृपया पहले एक छवि चुनें।</string>
+    <string name="ai_model_not_loaded">एआई मॉडल लोड नहीं हुआ।</string>
+
+
+    <string name="healthy_plant">🟢 स्वस्थ पौधा</string>
+
+    <string name="disease_detected">🔴 रोग पाया गया</string>
+
+    <string name="treatment_label">उपचार :</string>
+
+    <string name="prevention_label">बचाव :</string>
+
+    <string name="prediction_completed">पूर्वानुमान पूरा हुआ</string>
+
+    <string name="prediction_failed">पूर्वानुमान विफल</string>
+    <string name="leaf_image">पत्ती_चित्र</string>
+    <string name="city_label">📍</string>
+
+    <string name="temperature_icon">🌡</string>
+
+    <string name="humidity_icon">💧</string>
+
+    <string name="wind_icon">💨</string>
+
+    <string name="condition_icon">☁</string>
+
+    <string name="sunrise_icon">🌅</string>
+
+    <string name="sunset_icon">🌇</string>
+    <string name="weather_information">मौसम की जानकारी</string>
+    <string name="generating_ai_report">
+    🤖 एआई रिपोर्ट तैयार की जा रही है...
+</string>
+    <string name="ai_report_failed">
+    एआई रिपोर्ट उपलब्ध नहीं है। ऑफलाइन जानकारी दिखाई जा रही है।
+</string>
+    <string name="notifications">सूचनाएँ</string>
+    <string name="weather_notifications">मौसम पूर्वानुमान सूचनाएँ</string>
+    <string name="weather_notifications_desc">आपके सहेजे गए स्थान के लिए दैनिक मौसम पूर्वानुमान अपडेट प्राप्त करें।</string>
+    <string name="government_notifications">सरकारी कृषि अपडेट</string>
+    <string name="government_notifications_desc">किसान योजनाओं और कृषि जानकारी के दैनिक अपडेट प्राप्त करें।</string>
+    <string name="appearance">दिखावट</string>
+    <string name="dark_mode">डार्क मोड</string>
+    <string name="dark_mode_desc">ऐप में गहरे रंगों का उपयोग करें। ब्राइट/लाइट मोड के लिए बंद करें।</string>
+    <string name="notifications_enabled">सूचना सेटिंग सक्रिय हैं। मौसम और कृषि अपडेट प्रतिदिन आएंगे।</string>
+    <string name="refresh_weather">मौसम रीफ़्रेश करें</string>
+
+    <!-- Navigation labels -->
+    <string name="nav_home">होम</string>
+    <string name="nav_profile">किसान प्रोफ़ाइल</string>
+    <string name="nav_farm">फार्म प्रबंधन</string>
+    <string name="nav_disease">फसल रोग</string>
+    <string name="nav_fertilizer">एआई उर्वरक</string>
+    <string name="nav_weather">मौसम</string>
+    <string name="nav_market">बाज़ार भाव</string>
+    <string name="nav_ai_chat">एआई चैट सहायक</string>
+    <string name="nav_calendar">फसल कैलेंडर</string>
+    <string name="nav_specialist">फसल विशेषज्ञ</string>
+    <string name="nav_government">सरकारी योजनाएँ</string>
+    <string name="nav_learning">लर्निंग सेंटर</string>
+    <string name="nav_profit">लाभ कैलकुलेटर</string>
+    <string name="nav_reminders">फार्म रिमाइंडर</string>
+    <string name="nav_logout">लॉगआउट</string>
+    <string name="nav_farms">फार्म</string>
+    <string name="nav_scan">स्कैन</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_profile_short">प्रोफ़ाइल</string>
+
+</resources>

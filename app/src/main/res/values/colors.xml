@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- GENERAL APP -->
+    <color name="app_primary">#2E7D32</color>
+    <color name="app_primary_dark">#1B5E20</color>
+    <color name="app_accent">#81C784</color>
+
+    <color name="app_background">#F5F7F5</color>
+    <color name="app_surface">#FFFFFF</color>
+
+    <color name="app_text_primary">#212121</color>
+    <color name="app_text_secondary">#616161</color>
+    <color name="app_text_hint">#9E9E9E</color>
+
+    <color name="app_border">#BDBDBD</color>
+    <color name="app_link">#2E7D32</color>
+
+    <!-- DISEASE -->
+    <color name="disease_background">#F5F7F5</color>
+    <color name="disease_card">#FFFFFF</color>
+    <color name="disease_image_card">#FFFFFF</color>
+
+    <color name="disease_primary">#2E7D32</color>
+    <color name="disease_primary_text">#2E7D32</color>
+
+    <color name="disease_text">#212121</color>
+    <color name="disease_secondary_text">#616161</color>
+
+    <color name="disease_button">#81C784</color>
+    <color name="disease_button_text">#123B16</color>
+    <color name="disease_inner">#F8F9FA</color>
+    <color name="app_success">#2E7D32</color>
+    <color name="disease_heading">#2E7D32</color>
+    <color name="disease_confidence_heading">#1565C0</color>
+    <color name="disease_status_text">#FFFFFF</color>
+    <color name="disease_placeholder">#EEEEEE</color>
+
+    <color name="app_card_stroke">#4CAF50</color>
+    <color name="app_heading">#1B5E20</color>
+    <color name="app_status">#2E7D32</color>
+
+    <!-- HOME / FROSTED GLASS PALETTE -->
+    <color name="home_card_green">#DDF3E2</color>
+    <color name="home_card_blue">#DDEAF6</color>
+    <color name="home_card_purple">#E8DDF5</color>
+    <color name="home_card_amber">#F7E7C2</color>
+    <color name="home_card_teal">#D8F0E9</color>
+    <color name="home_card_olive">#E6F0D2</color>
+    <color name="home_card_indigo">#E0E7F7</color>
+    <color name="home_card_cyan">#D8EEF2</color>
+    <color name="home_icon">#176B2C</color>
+    <color name="home_title">#165A2A</color>
+    <color name="bottom_glass_start">#FFFFFF</color>
+    <color name="bottom_glass_end">#FFFFFF</color>
+    <color name="bottom_glass_stroke">#A8B8AE</color>
+    <color name="bottom_glass_icon">#1B6E30</color>
+    <color name="bottom_glass_text">#243229</color>
+    <color name="search_glass">#E7F0EA</color>
+
+
+    <color name="drawer_item_surface">#E8F5E9</color>
+    <color name="drawer_item_checked">#2E7D32</color>
+    <color name="drawer_item_normal">#424242</color>
+    <color name="drawer_header_start">#1B5E20</color>
+    <color name="drawer_header_center">#2E7D32</color>
+    <color name="drawer_header_end">#43A047</color>
+
+
+    <color name="module_header">#2E7D32</color>
+    <color name="module_header_dark">#1F6A31</color>
+    <color name="recommendation_card">#E8F5E9</color>
+    <color name="recommendation_text">#123B1A</color>
+    <color name="bottom_nav_active">#43A047</color>
+    <color name="bottom_nav_surface">#E0F0E4</color>
+    <color name="bottom_nav_stroke">#5C7965</color>
+    <color name="bottom_nav_inactive">#355442</color>
+</resources>

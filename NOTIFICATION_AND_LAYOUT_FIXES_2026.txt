@@ -1,0 +1,51 @@
+AI FARMER ASSISTANT - NOTIFICATION + LAYOUT FIXES
+
+1. GLOBAL SCREEN INSETS
+- Fixed Android 15 / targetSdk 35 edge-to-edge clipping.
+- All activities now receive safe status-bar and navigation-bar insets through BaseActivity.
+- This prevents titles and content from being pressed against the top of the phone.
+
+2. LOCK-SCREEN + NOTIFICATION-CENTER VISIBILITY
+- Weather Forecast & Alerts channel: IMPORTANCE_HIGH + public lock-screen visibility.
+- Government Agriculture Updates channel: IMPORTANCE_HIGH + public lock-screen visibility.
+- Farm Reminders channel: IMPORTANCE_HIGH + public lock-screen visibility.
+- General updates channel: public lock-screen visibility.
+- NotificationCompat notifications explicitly use VISIBILITY_PUBLIC.
+- Existing channels from the older project are migrated once so old low-importance settings do not silently remain.
+
+3. AUTOMATIC WEATHER FORECAST/ALERTS
+- Daily weather alarm at 07:30.
+- Uses OpenWeather One Call when available.
+- Falls back to Open-Meteo so the background forecast can still work without the paid/limited One Call endpoint.
+- Rain, storm, extreme-temperature and crop-disease-risk alerts are generated from the forecast.
+- Uses goAsync() while network work is running so the locked/closed app is less likely to lose the background callback.
+- Weather location is saved when the Weather screen obtains location, then background scheduling is enabled.
+
+4. AUTOMATIC GOVERNMENT SCHEME NOTIFICATIONS
+- Daily government scheme notification at 12:00.
+- Cycles through the schemes in SchemeRepository.
+- Notifications are saved to the app Notification Center as well as Android's notification shade/lock screen.
+- Firebase topics remain enabled for real push updates sent by the project's Firebase backend:
+  government_agriculture
+  weather_forecast
+
+5. APP NOTIFICATION CENTER
+- Notification events are saved even if Android POST_NOTIFICATIONS permission is denied.
+- Notification Center refreshes onResume.
+- Main notification badge refreshes onResume.
+
+6. FARM REMINDERS
+- Existing reminder notifications remain high priority/public.
+- Fixed time-change receiver handling so reminders can be rescheduled after clock changes.
+
+7. DARK MODE
+- Improved dark-mode text/surface colors in eligibility and crop-calendar screens.
+- Global insets fix also prevents dark-mode pages from being clipped at the top.
+
+IMPORTANT TEST REQUIREMENT
+Android itself can block notifications if the user has denied notification permission or disabled a channel in Settings.
+On Android 13+, allow:
+Settings > Apps > AI Farmer Assistant > Notifications
+and keep Weather Forecast & Alerts, Government Agriculture Updates and Farm Reminders enabled.
+
+For local weather alerts, open Weather once, allow location permission, and let it save the farmer's location. After that the scheduled background weather checks can run without the Weather screen being open.

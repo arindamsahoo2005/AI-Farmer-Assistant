@@ -1,0 +1,15 @@
+AI FARMER ASSISTANT - AAPT HINT FIX
+
+Fixed:
+- Removed invalid app:hint attributes from TextInputLayout.
+- Moved hints to the child TextInputEditText using android:hint.
+- Fixed activity_add_farm.xml (all farm fields).
+- Also fixed the same invalid app:hint usage in activity_chat.xml and activity_main.xml.
+- All XML resources parse successfully (0 XML parsing errors).
+
+Why the error happened:
+The installed Material Components version does not expose an app:hint resource attribute in the way the previous XML used it. Using android:hint on TextInputEditText is compatible and avoids the AAPT "attribute hint not found" error.
+
+Build:
+Android Studio -> Sync Project with Gradle Files -> Clean Project -> Rebuild Project.
+This environment could not run Gradle because the Gradle 8.10.2 distribution is not cached and external network access is unavailable.

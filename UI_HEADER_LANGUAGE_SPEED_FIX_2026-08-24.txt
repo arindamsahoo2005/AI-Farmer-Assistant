@@ -1,0 +1,15 @@
+AI Farmer Assistant - UI/Header/Language/Speed Fix
+
+Applied in this project:
+1. Added a consistent fixed module app bar to Farm Reminders and all Learning Center submodules (Videos, Season-wise Learning, Articles, PDF Guides).
+2. Fixed Learning Videos recycler sizing so content stays below the app bar.
+3. Fixed Learning Center video card text/background colors for dark mode.
+4. Added Bengali and Hindi drawer/bottom-navigation resource labels, including Farmer Profile.
+5. Added TranslationManager mappings for Farmer Profile in all supported languages so it does not fall back to English.
+6. Added a defensive localized nav_profile assignment in MainActivity.
+7. Reduced Gemini disease-analysis payload size from 1280px to 768px, JPEG quality from 82 to 68, removed verbose HTTP BODY logging, reduced retry count/delay, and limited generated output to 180 tokens for faster responses while keeping the same visual diagnosis flow.
+8. Kept the existing bottom navigation active pill implementation unchanged because it was already at the requested smaller size.
+
+Validation:
+- XML resource parsing completed successfully for layouts, values strings, and drawable XML files.
+- Full Gradle build could not be executed in this environment because the Gradle 8.10.2 distribution is not cached and external network access is unavailable. Open the project in Android Studio on the Windows PC and Sync/Build normally.

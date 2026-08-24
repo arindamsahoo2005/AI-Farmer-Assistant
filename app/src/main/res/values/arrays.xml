@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string-array name="states">
+
+        <item>All States</item>
+
+        <item>Central Government</item>
+
+        <item>West Bengal</item>
+
+        <item>Odisha</item>
+
+        <item>Bihar</item>
+
+        <item>Jharkhand</item>
+
+        <item>Assam</item>
+
+        <item>Karnataka</item>
+
+        <item>Tamil Nadu</item>
+
+        <item>Andhra Pradesh</item>
+
+        <item>Telangana</item>
+
+    </string-array>
+    <string-array name="categories">
+
+        <item>All Categories</item>
+
+        <item>Income Support</item>
+
+        <item>Crop Insurance</item>
+
+        <item>Agricultural Credit</item>
+
+        <item>Irrigation</item>
+
+        <item>Soil Health</item>
+
+        <item>Marketing</item>
+
+        <item>Organic Farming</item>
+
+        <item>Infrastructure</item>
+
+        <item>Farm Mechanization</item>
+
+        <item>Livestock</item>
+
+        <item>Fisheries</item>
+
+        <item>Digital Agriculture</item>
+
+        <item>Farmer Support</item>
+
+    </string-array>
+
+</resources>

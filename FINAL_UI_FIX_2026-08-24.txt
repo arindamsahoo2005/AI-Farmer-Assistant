@@ -1,0 +1,20 @@
+FINAL UI FIX 2026-08-24
+
+HOME
+- AI Farmer Assistant top app bar is fixed below the Android status bar. System time/battery/network icons remain visible normally.
+- Home content starts below the fixed app bar and has safe bottom padding.
+
+BOTTOM NAVIGATION
+- One cohesive deep-green navigation surface.
+- Only one rounded green active pill is rendered. Material 3 default active indicator is disabled, removing the extra purple/black indicator seen previously.
+- Active icon + label remain together inside the same pill.
+
+MODULE HEADERS
+- Fixed top app bars added to AI Fertilizer Recommendation, Crop Specialists, AI Eligibility, Learning Center, Farm Management, Profit Calculator, Government Schemes, Market Prices, Weather, Crop Disease and AI Chat.
+- Scrollable content is below the fixed header and cannot draw underneath it.
+- Smart Mandi uses the same header style.
+- Back arrows automatically finish the current module via BaseActivity.
+
+SYSTEM BARS
+- BaseActivity keeps content out of the status/navigation system-bar areas.
+- Status bar uses the app green header so the top area visually belongs to the app while Android continues to show time/battery/network indicators.

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI ರೈತ ಸಹಾಯಕ</string>
+    <string name="welcome">ರೈತರಿಗೆ ಸ್ವಾಗತ 👋</string>
+    <string name="subtitle">ಎಲ್ಲರಿಗೂ ಸ್ಮಾರ್ಟ್ ಕೃಷಿ</string>
+    <string name="search_hint">ಬೆಳೆ ಹುಡುಕಿ...</string>
+    <string name="crop_disease">ಬೆಳೆ ರೋಗ</string>
+    <string name="weather">ಹವಾಮಾನ</string>
+    <string name="market_price">ಮಾರುಕಟ್ಟೆ ಬೆಲೆ</string>
+    <string name="ai_chat">AI ಚಾಟ್</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್ಸ್</string>
+    <string name="history">ರೋಗ ಇತಿಹಾಸ</string>
+    <string name="choose_language">ಭಾಷೆ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_profile">ರೈತ ಪ್ರೊಫೈಲ್</string>
+    <string name="nav_farm">ಕೃಷಿ ನಿರ್ವಹಣೆ</string>
+    <string name="nav_disease">ಬೆಳೆ ರೋಗ</string>
+    <string name="nav_fertilizer">AI ಗೊಬ್ಬರ</string>
+    <string name="nav_weather">ಹವಾಮಾನ</string>
+    <string name="nav_market">ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು</string>
+    <string name="nav_ai_chat">AI ಚಾಟ್ ಸಹಾಯಕ</string>
+    <string name="nav_calendar">ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್</string>
+    <string name="nav_specialist">ಬೆಳೆ ತಜ್ಞ</string>
+    <string name="nav_government">ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು</string>
+    <string name="nav_learning">ಕಲಿಕಾ ಕೇಂದ್ರ</string>
+    <string name="nav_profit">ಲಾಭ ಕ್ಯಾಲ್ಕುಲೇಟರ್</string>
+    <string name="nav_reminders">ಕೃಷಿ ಜ್ಞಾಪನೆಗಳು</string>
+    <string name="nav_logout">ಲಾಗ್‌ಔಟ್</string>
+    <string name="nav_farms">ಕೃಷಿ ಭೂಮಿಗಳು</string>
+    <string name="nav_scan">ಸ್ಕ್ಯಾನ್</string>
+    <string name="nav_history">ಇತಿಹಾಸ</string>
+    <string name="nav_profile_short">ಪ್ರೊಫೈಲ್</string>
+    <string name="chat_title">AI ರೈತ ಸಹಾಯಕ</string>
+    <string name="chat_subtitle">ಬೆಳೆಗಳು, ಹವಾಮಾನ, ಕೀಟಗಳು ಮತ್ತು ಕೃಷಿ ಬಗ್ಗೆ ಕೇಳಿ</string>
+    <string name="chat_weather_advice">🌦️ ಹವಾಮಾನ ಸಲಹೆ</string>
+    <string name="chat_crop_disease">🐛 ಬೆಳೆ ರೋಗ</string>
+    <string name="chat_fertilizer">🌱 ಗೊಬ್ಬರ</string>
+    <string name="chat_market">💰 ಮಾರುಕಟ್ಟೆ</string>
+    <string name="chat_input_hint">ಕೃಷಿ ಬಗ್ಗೆ ಏನಾದರೂ ಕೇಳಿ...</string>
+    <string name="chat_voice_ready">AI ಧ್ವನಿ ಸಿದ್ಧ</string>
+</resources>

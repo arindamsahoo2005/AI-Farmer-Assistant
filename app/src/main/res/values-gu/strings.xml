@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI ખેડૂત સહાયક</string>
+    <string name="welcome">સ્વાગત છે ખેડૂત 👋</string>
+    <string name="subtitle">દરેક માટે સ્માર્ટ ખેતી</string>
+    <string name="search_hint">પાક શોધો...</string>
+    <string name="crop_disease">પાક રોગ</string>
+    <string name="weather">હવામાન</string>
+    <string name="market_price">બજાર ભાવ</string>
+    <string name="ai_chat">AI ચેટ</string>
+    <string name="settings">સેટિંગ્સ</string>
+    <string name="history">રોગ ઇતિહાસ</string>
+    <string name="choose_language">ભાષા પસંદ કરો</string>
+    <string name="save">સાચવો</string>
+    <string name="nav_home">હોમ</string>
+    <string name="nav_profile">ખેડૂત પ્રોફાઇલ</string>
+    <string name="nav_farm">ખેતી વ્યવસ્થાપન</string>
+    <string name="nav_disease">પાક રોગ</string>
+    <string name="nav_fertilizer">AI ખાતર</string>
+    <string name="nav_weather">હવામાન</string>
+    <string name="nav_market">બજાર ભાવ</string>
+    <string name="nav_ai_chat">AI ચેટ સહાયક</string>
+    <string name="nav_calendar">પાક કેલેન્ડર</string>
+    <string name="nav_specialist">પાક નિષ્ણાત</string>
+    <string name="nav_government">સરકારી યોજનાઓ</string>
+    <string name="nav_learning">લર્નિંગ સેન્ટર</string>
+    <string name="nav_profit">નફા કેલ્ક્યુલેટર</string>
+    <string name="nav_reminders">ખેતી રિમાઇન્ડર</string>
+    <string name="nav_logout">લૉગઆઉટ</string>
+    <string name="nav_farms">ખેતરો</string>
+    <string name="nav_scan">સ્કેન</string>
+    <string name="nav_history">ઇતિહાસ</string>
+    <string name="nav_profile_short">પ્રોફાઇલ</string>
+    <string name="chat_title">AI ખેડૂત સહાયક</string>
+    <string name="chat_subtitle">પાક, હવામાન, જીવાત અને ખેતી વિશે પૂછો</string>
+    <string name="chat_weather_advice">🌦️ હવામાન સલાહ</string>
+    <string name="chat_crop_disease">🐛 પાક રોગ</string>
+    <string name="chat_fertilizer">🌱 ખાતર</string>
+    <string name="chat_market">💰 બજાર</string>
+    <string name="chat_input_hint">ખેતી વિશે કંઈપણ પૂછો...</string>
+    <string name="chat_voice_ready">AI વોઇસ તૈયાર</string>
+</resources>

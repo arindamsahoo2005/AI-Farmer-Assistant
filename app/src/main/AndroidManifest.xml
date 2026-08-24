@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.arindam.aifarmerassistant">
+
+    <!-- Internet -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Camera -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Location -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- Audio -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Foreground Service -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <!-- Boot -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Wake Lock -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- Firebase -->
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+
+    <!-- Dynamic Receiver -->
+    <permission
+        android:name="${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+
+    <uses-permission
+        android:name="${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+
+    <!-- Camera Feature -->
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="false" />
+    <application
+
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:name=".AiFarmerApplication"
+        android:theme="@style/Theme.AIFarmerAssistant">
+
+        <!-- Main Activity is the launcher. The old in-app splash screen is
+             intentionally removed so a logged-in user opens directly on Home. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Kept for backward compatibility; it is no longer the launcher. -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="false"/>
+
+        <activity
+            android:name=".NotificationCenterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TaskReminderActivity"
+            android:exported="false" />
+
+        <!-- Login -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"/>
+
+        <!-- Signup -->
+        <activity
+            android:name=".auth.SignupActivity"
+            android:exported="false"/>
+
+        <!-- Forgot Password -->
+        <activity
+            android:name=".auth.ForgotPasswordActivity"
+            android:exported="false"/>
+
+        <!-- Farmer Profile -->
+        <activity
+            android:name=".profile.FarmerProfileActivity"
+            android:exported="false"/>
+
+        <!-- Edit Profile -->
+        <activity
+            android:name=".profile.EditProfileActivity"
+            android:exported="false"/>
+        <!-- ================= FARM MANAGEMENT ================= -->
+
+        <activity
+            android:name=".farm.FarmListActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".farm.AddFarmActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".farm.FarmDetailsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".farm.EditFarmActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= DISEASE DETECTION ================= -->
+
+        <activity
+            android:name=".DiseaseActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CropDiseaseActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+
+        <!-- ================= WEATHER ================= -->
+
+        <activity
+            android:name=".WeatherActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= MARKET ================= -->
+
+        <activity
+            android:name=".MarketActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MandiActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= CHAT ================= -->
+
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= HISTORY ================= -->
+
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= SETTINGS ================= -->
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+        <!-- ================= CROP CALENDAR ================= -->
+
+        <activity
+            android:name=".CropCalendarActivity"
+            android:exported="false" />
+
+
+
+
+
+        <!-- ================= FERTILIZER ================= -->
+
+        <activity
+            android:name=".fertilizer.FertilizerActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= CROP SPECIALIST ================= -->
+
+        <activity
+            android:name=".specialist.CropSpecialistActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= GOVERNMENT SCHEMES ================= -->
+
+        <activity
+            android:name=".schemes.GovernmentSchemesActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= ELIGIBILITY ================= -->
+
+        <activity
+            android:name=".eligibility.EligibilityActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= LEARNING ================= -->
+
+        <activity
+            android:name=".learning.LearningActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".learning.VideoActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".learning.PdfActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".learning.ArticleActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".learning.SeasonActivity"
+            android:exported="false" />
+
+
+
+        <!-- ================= PROFIT CALCULATOR ================= -->
+
+        <activity
+            android:name=".calculator.ProfitCalculatorActivity"
+            android:exported="false" />
+        <!-- ================= CLOUDINARY UPLOAD ================= -->
+
+        <activity
+            android:name=".UploadWidgetActivity"
+            android:exported="false" />
+
+
+
+
+        <service
+            android:name=".notifications.FarmerMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <receiver
+            android:name=".notifications.ReminderReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".notifications.NetworkNotificationJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="true" />
+
+        <receiver
+            android:name=".notifications.NotificationReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- ================= FILE PROVIDER ================= -->
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+
+        </provider>
+
+
+
+
+
+
+
+        <!-- ================= ML KIT (Optional) ================= -->
+
+        <!-- Firebase fallback channel for notification messages that do not
+             specify a channel. Individual weather/government messages created
+             by the app use their dedicated high-importance channels. -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="general_updates" />
+
+        <meta-data
+            android:name="com.google.mlkit.vision.DEPENDENCIES"
+            android:value="barcode" />
+
+    </application>
+
+</manifest>

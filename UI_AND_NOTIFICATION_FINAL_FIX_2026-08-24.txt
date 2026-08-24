@@ -1,0 +1,32 @@
+FINAL UI + NOTIFICATION FIXES
+
+1. System bars / upper clipping
+- BaseActivity no longer uses edge-to-edge content for normal screens.
+- Android now lays activity content between status/navigation bars.
+- This prevents top header clipping and the drawer profile image from being cut.
+
+2. Home search overlap
+- Disabled TextInputLayout floating hint for the search box.
+- Search text is now the EditText hint.
+- Added proper compound-drawable spacing and vertical alignment so search icon/text/microphone do not overlap.
+
+3. Rounded bottom navigation
+- Added rounded bottom navigation container.
+- Added a rounded green active pill that contains both the selected icon and label.
+- Active pill moves with Home/Farms/Scan/History/Profile.
+- Removed Material default active indicator to avoid the old detached icon/label look.
+
+4. Bengali translation
+- Added Bengali translations for Farmer Profile, Edit Profile, Name, Email, Phone.
+- Added Bengali translation for AI Farmer Assistant and dynamic drawer greetings.
+- Farmer Profile drawer item now translates to কৃষক প্রোফাইল when Bengali is selected.
+
+5. Background notifications
+- Existing Firebase Cloud Messaging service remains enabled for background push notifications.
+- Notification channels are PUBLIC on lock screen and have badges.
+- Existing network-aware JobScheduler continues to run when network becomes available, even when the app UI is not open, subject to Android battery/background restrictions.
+- Android 13+ still requires notification permission to be granted once by the user.
+
+Build note:
+- Source/XML validation was completed locally.
+- Gradle assembleDebug could not be executed in this environment because Gradle 8.10.2 was not cached and outbound network access is unavailable. The project remains a normal Android Studio/Gradle project.

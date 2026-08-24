@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================= -->
+    <!-- App -->
+    <!-- ========================= -->
+
+    <string name="app_name">AI Farmer Assistant</string>
+
+    <!-- ========================= -->
+    <!-- Dashboard -->
+    <!-- ========================= -->
+
+    <string name="welcome">Welcome Farmer 👋</string>
+    <string name="subtitle">Smart Farming for Everyone</string>
+    <string name="search_hint">Search crops...</string>
+
+    <!-- Home Cards -->
+    <string name="crop_disease">Crop Disease</string>
+    <string name="weather">Weather</string>
+    <string name="market_price">Market Price</string>
+    <string name="ai_chat">AI Chat</string>
+    <string name="settings">Settings</string>
+    <string name="history">Disease History</string>
+
+    <!-- ========================= -->
+    <!-- Settings -->
+    <!-- ========================= -->
+
+    <string name="choose_language">Choose Language</string>
+    <string name="save">Save</string>
+
+    <!-- ========================= -->
+    <!-- Weather -->
+    <!-- ========================= -->
+
+    <string name="city">City</string>
+    <string name="temperature">Temperature</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind_speed">Wind Speed</string>
+    <string name="condition">Condition</string>
+    <string name="sunrise">Sunrise</string>
+    <string name="sunset">Sunset</string>
+
+    <string name="location_permission_denied">
+        Location permission denied
+    </string>
+
+    <string name="unable_to_load_weather">
+        Unable to load weather.
+    </string>
+
+    <!-- ========================= -->
+    <!-- Disease Screen -->
+    <!-- ========================= -->
+
+    <string name="disease_title">
+        🌿 AI Farmer Assistant
+    </string>
+
+    <string name="disease_subtitle">
+        AI Powered Crop Disease Detection
+    </string>
+
+    <string name="open_camera">
+        📷 Open Camera
+    </string>
+
+    <string name="choose_gallery">
+        🖼 Choose from Gallery
+    </string>
+
+    <string name="analyze_disease">
+        🔍 Analyze Disease
+    </string>
+
+    <string name="disease_detection">
+        🌿 Disease Detection
+    </string>
+
+    <string name="disease_label">
+        Disease :
+    </string>
+
+    <string name="ai_confidence">
+        📊 AI Confidence
+    </string>
+
+    <string name="confidence_label">
+        Confidence :
+    </string>
+
+    <string name="waiting_prediction">
+        Waiting for Prediction...
+    </string>
+
+    <string name="recommended_treatment">
+        💊 Recommended Treatment
+    </string>
+
+    <string name="treatment_placeholder">
+        Treatment information will appear here.
+    </string>
+
+    <string name="prevention_tips">
+        🛡 Prevention Tips
+    </string>
+
+    <string name="prevention_placeholder">
+        Prevention information will appear here.
+    </string>
+
+    <!-- ========================= -->
+    <!-- Common Messages -->
+    <!-- ========================= -->
+
+    <string name="loading">Loading...</string>
+
+    <string name="success">Success</string>
+
+    <string name="failed">Failed</string>
+
+    <string name="cancel">Cancel</string>
+
+    <string name="ok">OK</string>
+
+    <string name="yes">Yes</string>
+
+    <string name="no">No</string>
+    <string name="image_captured_successfully">Image Captured Successfully</string>
+
+    <string name="no_image_selected">No image selected</string>
+    <string name="failed_to_load_ai_model">Failed to load AI model</string>
+    <string name="unable_to_open_camera">Unable to open camera.</string>
+    <string name="select_image_first">Please select an image first.</string>
+    <string name="ai_model_not_loaded">AI model not loaded.</string>
+
+
+    <string name="healthy_plant">🟢 HEALTHY PLANT</string>
+
+    <string name="disease_detected">🔴 DISEASE DETECTED</string>
+
+    <string name="treatment_label">Treatment :</string>
+
+    <string name="prevention_label">Prevention :</string>
+
+    <string name="prediction_completed">Prediction Completed</string>
+
+    <string name="prediction_failed">Prediction Failed</string>
+    <string name="leaf_image">Leaf_Image</string>
+    <string name="city_label">📍</string>
+
+    <string name="temperature_icon">🌡</string>
+
+    <string name="humidity_icon">💧</string>
+
+    <string name="wind_icon">💨</string>
+
+    <string name="condition_icon">☁</string>
+
+    <string name="sunrise_icon">🌅</string>
+
+    <string name="sunset_icon">🌇</string>
+    <string name="weather_information">Weather Information</string>
+    <string name="generating_ai_report">
+    🤖 Generating AI report...
+</string>
+    <string name="ai_report_failed">
+    AI report unavailable. Showing offline information.
+</string>
+
+    <string name="notifications">Notifications</string>
+    <string name="weather_notifications">Weather forecast notifications</string>
+    <string name="weather_notifications_desc">Get daily weather forecast updates for your saved location.</string>
+    <string name="government_notifications">Government agriculture updates</string>
+    <string name="government_notifications_desc">Get daily farmer-scheme and agriculture information updates.</string>
+    <string name="appearance">Appearance</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="dark_mode_desc">Use dark colors across the app. Turn off for bright/light mode.</string>
+    <string name="notifications_enabled">Notification settings are active. Weather and agriculture updates will arrive daily.</string>
+
+    <string name="feels_like">Feels like</string>
+    <string name="rain_probability">Rain probability</string>
+    <string name="uv_index">UV index</string>
+    <string name="hourly_forecast">Hourly forecast</string>
+    <string name="seven_day_forecast">7-day forecast</string>
+    <string name="weather_alerts">Weather alerts</string>
+    <string name="farming_advice">Weather-based farming advice</string>
+    <string name="weather_local_area">📍 Your local area</string>
+    <string name="not_available">Not available</string>
+    <string name="weather_advanced_fallback">Advanced forecast is unavailable right now. Current weather is shown below.</string>
+    <string name="official_weather_alerts">Official weather alerts</string>
+    <string name="heavy_rain_warning">Heavy rain is likely in the next few days. Check drainage and avoid pesticide spraying before rain.</string>
+    <string name="storm_warning">Thunderstorm/storm conditions are possible. Secure equipment and avoid exposed field work.</string>
+    <string name="extreme_temperature_warning">Extreme temperature is possible. Adjust irrigation and protect sensitive crops.</string>
+    <string name="no_severe_alerts">No severe weather alerts detected for the available forecast.</string>
+    <string name="rain_advice">Rain is likely. Avoid unnecessary irrigation and postpone pesticide spraying before rainfall.</string>
+    <string name="heat_advice">High heat is possible. Irrigate in the early morning or evening and avoid stressful midday field work.</string>
+    <string name="humidity_advice">High humidity can increase fungal disease risk. Inspect leaves and improve field ventilation/drainage.</string>
+    <string name="wind_advice">Strong wind is possible. Avoid spraying and secure loose farm equipment.</string>
+    <string name="spray_advice">Rainy conditions can wash pesticides away. Avoid spraying just before rainfall.</string>
+    <string name="favorable_weather_advice">Weather conditions look favorable for normal farming activities. Continue routine crop monitoring.</string>
+    <string name="loading_weather_advice">Loading weather-based farming advice...</string>
+    <string name="smart_notifications_desc">Choose exactly which weather, farm, government and market alerts you want.</string>
+    <string name="rain_alerts">Heavy rain alerts</string>
+    <string name="storm_alerts">Storm / cyclone alerts</string>
+    <string name="extreme_temperature_alerts">Extreme temperature alerts</string>
+    <string name="irrigation_reminders">Irrigation reminders</string>
+    <string name="fertilizer_reminders">Fertilizer reminders</string>
+    <string name="pest_alerts">Pest-control alerts</string>
+    <string name="harvest_reminders">Harvest reminders</string>
+    <string name="mandi_price_alerts">Mandi price alerts</string>
+    <string name="disease_alerts">Crop disease-risk alerts</string>
+    <string name="farm_task_reminders">Farm task reminders</string>
+    <string name="notification_schedule_info">Daily checks: weather 7:30 AM • farm care 9:00 AM • government updates 12:00 PM • mandi prices 6:00 PM. Exact task reminders use their selected time.</string>
+    <string name="refresh_weather">Refresh weather</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Farmer Profile</string>
+    <string name="nav_farm">Farm Management</string>
+    <string name="nav_disease">Crop Disease</string>
+    <string name="nav_fertilizer">AI Fertilizer</string>
+    <string name="nav_weather">Weather</string>
+    <string name="nav_market">Market Prices</string>
+    <string name="nav_ai_chat">AI Chat Assistant</string>
+    <string name="nav_calendar">Crop Calendar</string>
+    <string name="nav_specialist">Crop Specialist</string>
+    <string name="nav_government">Government Schemes</string>
+    <string name="nav_learning">Learning Center</string>
+    <string name="nav_profit">Profit Calculator</string>
+    <string name="nav_reminders">Farm Reminders</string>
+    <string name="nav_logout">Logout</string>
+    <string name="nav_farms">Farms</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile_short">Profile</string>
+    <string name="chat_title">AI Farmer Assistant</string>
+    <string name="chat_subtitle">Ask about crops, weather, pests &amp; farming</string>
+    <string name="chat_weather_advice">🌦️ Weather advice</string>
+    <string name="chat_crop_disease">🐛 Crop disease</string>
+    <string name="chat_fertilizer">🌱 Fertilizer</string>
+    <string name="chat_market">💰 Market</string>
+    <string name="chat_input_hint">Ask anything about farming...</string>
+    <string name="chat_voice_ready">AI Voice Ready</string>
+
+    <string name="search_features">Search features</string>
+</resources>

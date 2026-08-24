@@ -1,0 +1,15 @@
+AI Farmer Assistant - Disease Detection Fix
+
+Fixed:
+1. Local PlantVillage model no longer treats brown/skin/wood/furniture pixels as vegetation.
+2. Local fallback now uses a conservative green/yellow-green vegetation gate before classification.
+3. The local confidence threshold remains 50% so genuine crop images around 50-60% are not unnecessarily rejected.
+4. "Prediction Completed" toast was removed because it covered the result card.
+5. Gemini prompt was strengthened to reject people, rooms, furniture, buckets, artwork, etc. and to return Uncertain instead of forcing a disease.
+6. Gemini vision remains the preferred detector when GEMINI_API_KEY is configured. This is required for reliable detection of crops outside the PlantVillage classes (for example many rice/wheat diseases).
+
+The local PlantVillage model is still a closed-set model. It can only reliably classify the disease classes present in app/src/main/assets/labels.txt.
+
+7. Gemini report generation is now optional: missing/failed Gemini calls automatically fall back to the local treatment/prevention report instead of showing "Failed to generate AI report".
+8. For crops outside the bundled 38 PlantVillage classes, configure GEMINI_API_KEY so Gemini Vision can perform the broader crop/disease diagnosis.
+9. Weather and disease screens now use night-mode color resources so content remains readable in dark mode.

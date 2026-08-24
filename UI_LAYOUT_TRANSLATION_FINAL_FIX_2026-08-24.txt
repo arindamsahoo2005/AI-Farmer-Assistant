@@ -1,0 +1,42 @@
+AI FARMER ASSISTANT - UI / MULTILINGUAL / INSET FIX
+===================================================
+
+Fixed from the screenshots supplied by the user:
+
+1. Duplicate English + Bengali text in Material text fields
+   - Search on Home now uses TextInputLayout's single hint.
+   - AI Chat composer now uses TextInputLayout's single hint.
+   - Add Farm fields now use TextInputLayout hints.
+   - This prevents Material TextInputLayout + EditText from drawing two hints.
+
+2. TranslationManager
+   - Runtime translation now changes only exact English source strings.
+   - It no longer performs substring replacement on already translated text.
+   - This prevents repeated language application from producing mixed/duplicated UI.
+   - Android resource translations remain the primary localization mechanism.
+
+3. System bars / clipped module headers
+   - BaseActivity now applies status-bar insets to the actual activity content child.
+   - Avoids double inset handling through android.R.id.content.
+   - Main DrawerLayout no longer adds a second fitsSystemWindows inset.
+   - Module headers changed to 72dp with safe horizontal padding and two-line ellipsis.
+   - Farm Management RecyclerView offset updated from 64dp to 72dp.
+
+4. Bottom navigation
+   - Height: 72dp (medium, not overly thick).
+   - No translation by navigation-bar inset.
+   - Full width and flush to the bottom of the app content.
+   - System navigation bar uses the same solid navigation surface color.
+   - No rounded liquid/frosted glass shape.
+   - Multilingual labels use 11sp and one line with ellipsis to prevent clipping.
+
+5. Solid colors
+   - Solid dark/light navigation colors.
+   - No blur, alpha glass or gradient is used for the bottom navigation.
+
+Validation
+----------
+- All 140 XML resources parsed successfully.
+- No XML parse errors found after the changes.
+- No remaining Main Home Search EditText hint duplication.
+- No remaining bottom navigation inset translation code.

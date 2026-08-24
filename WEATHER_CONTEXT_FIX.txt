@@ -1,0 +1,15 @@
+WEATHER ACTIVITY CONTEXT FIX
+
+Fixed WeatherActivity.java compile error:
+
+NotificationManagerHelper.createChannels(this)
+NotificationScheduler.schedule(this)
+
+were being called inside the anonymous LocationHelper.LocationCallback. Inside that callback,
+"this" refers to the callback object, not the WeatherActivity Context.
+
+Both calls now correctly use:
+WeatherActivity.this
+
+This resolves:
+"incompatible types: <anonymous LocationCallback> cannot be converted to Context"

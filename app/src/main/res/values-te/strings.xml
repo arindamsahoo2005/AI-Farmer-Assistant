@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI రైతు సహాయకుడు</string>
+    <string name="welcome">రైతుకు స్వాగతం 👋</string>
+    <string name="subtitle">అందరికీ స్మార్ట్ వ్యవసాయం</string>
+    <string name="search_hint">పంటను వెతకండి...</string>
+    <string name="crop_disease">పంట వ్యాధి</string>
+    <string name="weather">వాతావరణం</string>
+    <string name="market_price">మార్కెట్ ధర</string>
+    <string name="ai_chat">AI చాట్</string>
+    <string name="settings">సెట్టింగ్స్</string>
+    <string name="history">వ్యాధి చరిత్ర</string>
+    <string name="choose_language">భాషను ఎంచుకోండి</string>
+    <string name="save">సేవ్ చేయండి</string>
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_profile">రైతు ప్రొఫైల్</string>
+    <string name="nav_farm">వ్యవసాయ నిర్వహణ</string>
+    <string name="nav_disease">పంట వ్యాధి</string>
+    <string name="nav_fertilizer">AI ఎరువు</string>
+    <string name="nav_weather">వాతావరణం</string>
+    <string name="nav_market">మార్కెట్ ధరలు</string>
+    <string name="nav_ai_chat">AI చాట్ సహాయకుడు</string>
+    <string name="nav_calendar">పంట క్యాలెండర్</string>
+    <string name="nav_specialist">పంట నిపుణుడు</string>
+    <string name="nav_government">ప్రభుత్వ పథకాలు</string>
+    <string name="nav_learning">లెర్నింగ్ సెంటర్</string>
+    <string name="nav_profit">లాభాల కాలిక్యులేటర్</string>
+    <string name="nav_reminders">వ్యవసాయ రిమైండర్లు</string>
+    <string name="nav_logout">లాగౌట్</string>
+    <string name="nav_farms">పొలాలు</string>
+    <string name="nav_scan">స్కాన్</string>
+    <string name="nav_history">చరిత్ర</string>
+    <string name="nav_profile_short">ప్రొఫైల్</string>
+    <string name="chat_title">AI రైతు సహాయకుడు</string>
+    <string name="chat_subtitle">పంటలు, వాతావరణం, తెగుళ్లు మరియు వ్యవసాయం గురించి అడగండి</string>
+    <string name="chat_weather_advice">🌦️ వాతావరణ సలహా</string>
+    <string name="chat_crop_disease">🐛 పంట వ్యాధి</string>
+    <string name="chat_fertilizer">🌱 ఎరువు</string>
+    <string name="chat_market">💰 మార్కెట్</string>
+    <string name="chat_input_hint">వ్యవసాయం గురించి ఏదైనా అడగండి...</string>
+    <string name="chat_voice_ready">AI వాయిస్ సిద్ధంగా ఉంది</string>
+</resources>

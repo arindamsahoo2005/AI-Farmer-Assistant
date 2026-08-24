@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI விவசாயி உதவியாளர்</string>
+    <string name="welcome">விவசாயி வரவேற்கிறோம் 👋</string>
+    <string name="subtitle">அனைவருக்கும் ஸ்மார்ட் விவசாயம்</string>
+    <string name="search_hint">பயிரைத் தேடுங்கள்...</string>
+    <string name="crop_disease">பயிர் நோய்</string>
+    <string name="weather">வானிலை</string>
+    <string name="market_price">சந்தை விலை</string>
+    <string name="ai_chat">AI அரட்டை</string>
+    <string name="settings">அமைப்புகள்</string>
+    <string name="history">நோய் வரலாறு</string>
+    <string name="choose_language">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="save">சேமி</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_profile">விவசாயி சுயவிவரம்</string>
+    <string name="nav_farm">பண்ணை மேலாண்மை</string>
+    <string name="nav_disease">பயிர் நோய்</string>
+    <string name="nav_fertilizer">AI உரம்</string>
+    <string name="nav_weather">வானிலை</string>
+    <string name="nav_market">சந்தை விலைகள்</string>
+    <string name="nav_ai_chat">AI அரட்டை உதவியாளர்</string>
+    <string name="nav_calendar">பயிர் நாட்காட்டி</string>
+    <string name="nav_specialist">பயிர் நிபுணர்</string>
+    <string name="nav_government">அரசுத் திட்டங்கள்</string>
+    <string name="nav_learning">கற்றல் மையம்</string>
+    <string name="nav_profit">லாபக் கணிப்பான்</string>
+    <string name="nav_reminders">பண்ணை நினைவூட்டல்கள்</string>
+    <string name="nav_logout">வெளியேறு</string>
+    <string name="nav_farms">பண்ணைகள்</string>
+    <string name="nav_scan">ஸ்கேன்</string>
+    <string name="nav_history">வரலாறு</string>
+    <string name="nav_profile_short">சுயவிவரம்</string>
+    <string name="chat_title">AI விவசாயி உதவியாளர்</string>
+    <string name="chat_subtitle">பயிர்கள், வானிலை, பூச்சிகள் மற்றும் விவசாயம் பற்றி கேளுங்கள்</string>
+    <string name="chat_weather_advice">🌦️ வானிலை ஆலோசனை</string>
+    <string name="chat_crop_disease">🐛 பயிர் நோய்</string>
+    <string name="chat_fertilizer">🌱 உரம்</string>
+    <string name="chat_market">💰 சந்தை</string>
+    <string name="chat_input_hint">விவசாயம் பற்றி ஏதாவது கேளுங்கள்...</string>
+    <string name="chat_voice_ready">AI குரல் தயார்</string>
+</resources>

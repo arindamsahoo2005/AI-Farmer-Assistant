@@ -1,0 +1,9 @@
+AI Farmer Assistant – UI + Crop Disease Speed Fix
+
+1. Bottom navigation active green pill reduced from 92dp x 56dp to 68dp x 44dp.
+2. Crop Calendar now has the same safe fixed module header as other modules.
+3. Crop Calendar content is in a weighted ScrollView below the header, preventing the title/content from being hidden under the status/header area.
+4. Crop Disease analysis no longer performs a separate Gemini plant-validation request before the disease request. The main disease prompt performs plant verification, so one network request is used instead of two.
+5. Vision images are resized to a maximum 1280px side before upload and JPEG quality is 82 to reduce upload/processing time while retaining useful leaf detail.
+6. Retry delay for transient Gemini rate-limit responses starts at 1.2 seconds.
+7. Existing local TFLite fallback and vegetation safety gate remain available when Gemini is unavailable.

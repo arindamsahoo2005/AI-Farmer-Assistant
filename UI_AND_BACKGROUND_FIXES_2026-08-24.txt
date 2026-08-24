@@ -1,0 +1,40 @@
+AI Farmer Assistant - UI / Background / Location / Language Fixes
+
+1. Bottom navigation
+- Reduced height to 64dp (medium size).
+- Solid light/dark surfaces instead of liquid/frosted glass.
+- Green active indicator and readable inactive/active icon/text colors.
+- Compensates for Android 15 navigation-bar insets so the bar visually touches the bottom edge.
+
+2. Home modules
+- More saturated solid dark-mode module colors.
+- Brighter title/icon colors for dark mode readability.
+
+3. Module upper headers
+- Added attached solid green header layers to AI Fertilizer, Crop Specialist, AI Eligibility, Learning Center, Farm Management, Profit Calculator and Government Schemes.
+- Smart Mandi keeps its attached toolbar and its AI Recommendation card now has dark-mode readable colors.
+
+4. Notifications
+- Added a persisted JobScheduler network-aware refresh.
+- When internet becomes available after the app has already been used once, Android can run the refresh in the background even if the UI is closed.
+- Weather, government and mandi updates are refreshed at most once per day to prevent spam.
+- Daily alarm notifications remain as fallback.
+- Notification history schema bumped to clear stale test notifications.
+- On Android 13+, the notification permission is respected; the background job will retry instead of consuming the day's refresh before permission is granted.
+
+5. Farm location
+- Farm Management -> Add Farm -> Current Location now checks device Location Services.
+- If Location is off, Android's official location-resolution dialog is opened; after the user enables Location, the app automatically continues and fills latitude/longitude.
+- Android does not permit an ordinary app to silently switch the system Location toggle without user interaction.
+
+6. Government schemes search
+- SearchView icon now reliably expands and focuses the search field and opens the keyboard.
+- Search field/header styling improved for dark mode.
+
+7. Languages
+- Added: English, Hindi, Bengali, Odia, Assamese, Marathi, Tamil, Telugu, Kannada and Gujarati.
+- Added a local runtime translation layer for navigation and the major static UI labels across activities.
+
+Build note:
+- XML resources were parsed successfully in the workspace.
+- Full Gradle build could not be executed in this environment because Gradle 8.10.2 was not cached and external network access is unavailable.

@@ -1,0 +1,6 @@
+Bottom navigation final UI fix:
+- Reduced custom bottom navigation height from 72dp to 64dp.
+- Reduced active green pill to 64x42dp so it stays around the icon + label.
+- Increased navigation icon size to 24dp for better visibility.
+- Removed the extra bottom margin so the bar is flush with the bottom edge.
+- Clamped active pill X position so Profile can never overflow outside the bar.

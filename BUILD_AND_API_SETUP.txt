@@ -1,0 +1,81 @@
+AI FARMER ASSISTANT - FIXED PROJECT
+====================================
+
+This ZIP contains the corrected Android Studio project.
+
+FIXES INCLUDED
+--------------
+1. NetworkNotificationScheduler.java:
+   - Correct JobInfo import:
+     android.app.job.JobInfo
+   - Correct JobScheduler import:
+     android.app.job.JobScheduler
+   - Network-constrained persisted JobService scheduling.
+   - Safe rescheduling/cancellation.
+
+2. Bottom navigation:
+   - Medium 60dp height.
+   - Full-width and flush with the bottom edge.
+   - Solid background; no liquid/frosted/glass effect.
+   - Improved dark-mode colors.
+
+3. AI Chat:
+   - Composer redesigned for narrow screens.
+   - Camera/gallery/voice controls no longer collide with the text box/send button.
+   - Chat labels use language resources.
+
+4. Languages:
+   - English, Hindi, Bengali, Odia, Assamese, Marathi, Tamil, Telugu,
+     Kannada and Gujarati resources are included.
+   - Navigation and major AI Chat labels use translated resources.
+
+5. Disease detection:
+   - The old separate secondary Gemini report request was removed.
+   - Gemini Vision remains the primary online diagnosis path.
+   - Local TensorFlow Lite remains the offline fallback.
+
+6. XML/Java source checks:
+   - XML resources parse successfully.
+   - Java source brace checks pass.
+   - No source file contains the invalid android.app.JobInfo import.
+
+BUILD
+-----
+Open this folder in Android Studio:
+    AI-Farmer-Assistant
+
+Then:
+    File -> Sync Project with Gradle Files
+    Build -> Clean Project
+    Build -> Rebuild Project
+
+If Android Studio asks for an Android SDK location, select your installed
+Android SDK. The project uses compileSdk 35, targetSdk 35 and Java 11.
+
+MARKET API
+----------
+The mandi market screen uses the Government of India data.gov.in API.
+
+Add your key to local.properties:
+
+    DATA_GOV_API_KEY=YOUR_KEY_FROM_DATA_GOV_IN
+
+The app will not send an empty key. If the key is missing, the market screen
+shows a configuration message instead of producing:
+    HTTP 400
+    Authorization field missing
+
+GEMINI API
+----------
+For online AI/disease vision features add:
+
+    GEMINI_API_KEY=YOUR_GEMINI_KEY
+
+to local.properties.
+
+IMPORTANT
+---------
+The ZIP is source-checked, but a final Gradle APK build could not be performed
+in this isolated environment because Gradle 8.10.2 and external dependencies
+were not available offline. Android Studio can download them during the first
+Gradle sync when network access is available.

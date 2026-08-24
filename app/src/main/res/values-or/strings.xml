@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ଏଆଇ କୃଷକ ସହାୟକ</string>
+    <string name="welcome">ସ୍ୱାଗତ କୃଷକ 👋</string>
+    <string name="subtitle">ସମସ୍ତଙ୍କ ପାଇଁ ସ୍ମାର୍ଟ କୃଷି</string>
+    <string name="search_hint">ଫସଲ ଖୋଜନ୍ତୁ...</string>
+    <string name="crop_disease">ଫସଲ ରୋଗ</string>
+    <string name="weather">ପାଣିପାଗ</string>
+    <string name="market_price">ବଜାର ମୂଲ୍ୟ</string>
+    <string name="ai_chat">ଏଆଇ ଚାଟ</string>
+    <string name="settings">ସେଟିଂସ</string>
+    <string name="history">ରୋଗ ଇତିହାସ</string>
+    <string name="choose_language">ଭାଷା ବାଛନ୍ତୁ</string>
+    <string name="save">ସଞ୍ଚୟ କରନ୍ତୁ</string>
+    <string name="nav_home">ହୋମ</string>
+    <string name="nav_profile">କୃଷକ ପ୍ରୋଫାଇଲ</string>
+    <string name="nav_farm">ଖେତ ପରିଚାଳନା</string>
+    <string name="nav_disease">ଫସଲ ରୋଗ</string>
+    <string name="nav_fertilizer">ଏଆଇ ସାର</string>
+    <string name="nav_weather">ପାଣିପାଗ</string>
+    <string name="nav_market">ବଜାର ଦର</string>
+    <string name="nav_ai_chat">ଏଆଇ ଚାଟ ସହାୟକ</string>
+    <string name="nav_calendar">ଫସଲ କ୍ୟାଲେଣ୍ଡର</string>
+    <string name="nav_specialist">ଫସଲ ବିଶେଷଜ୍ଞ</string>
+    <string name="nav_government">ସରକାରୀ ଯୋଜନା</string>
+    <string name="nav_learning">ଶିକ୍ଷା କେନ୍ଦ୍ର</string>
+    <string name="nav_profit">ଲାଭ କ୍ୟାଲକୁଲେଟର</string>
+    <string name="nav_reminders">ଖେତ ସ୍ମରଣ</string>
+    <string name="nav_logout">ଲଗଆଉଟ</string>
+    <string name="nav_farms">ଖେତ</string>
+    <string name="nav_scan">ସ୍କାନ</string>
+    <string name="nav_history">ଇତିହାସ</string>
+    <string name="nav_profile_short">ପ୍ରୋଫାଇଲ</string>
+    <string name="chat_title">ଏଆଇ କୃଷକ ସହାୟକ</string>
+    <string name="chat_subtitle">ଫସଲ, ପାଣିପାଗ, ପୋକ ଓ କୃଷି ବିଷୟରେ ପଚାରନ୍ତୁ</string>
+    <string name="chat_weather_advice">🌦️ ପାଣିପାଗ ପରାମର୍ଶ</string>
+    <string name="chat_crop_disease">🐛 ଫସଲ ରୋଗ</string>
+    <string name="chat_fertilizer">🌱 ସାର</string>
+    <string name="chat_market">💰 ବଜାର</string>
+    <string name="chat_input_hint">କୃଷି ବିଷୟରେ କିଛି ପଚାରନ୍ତୁ...</string>
+    <string name="chat_voice_ready">ଏଆଇ ଭଏସ୍ ପ୍ରସ୍ତୁତ</string>
+</resources>

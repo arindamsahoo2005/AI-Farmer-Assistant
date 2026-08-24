@@ -1,0 +1,14 @@
+AI Farmer Assistant - ML detection update
+
+The crop disease detector now uses a two-stage visual pipeline:
+1) Gemini vision plant/non-plant gate.
+2) Gemini visual disease diagnosis for supported/unsupported crops, with the local PlantVillage TFLite model kept as a fallback.
+
+This prevents random objects such as chairs, buckets, rooms, people, etc. from being forced into a PlantVillage disease class.
+
+The local PlantVillage model is a closed-set model and does not contain every crop (for example, many rice/wheat diseases are not represented). Gemini vision is therefore used as the primary visual diagnosis when GEMINI_API_KEY is configured.
+
+If you use a previous local.properties file, keep your existing GEMINI_API_KEY there.
+
+After opening the project:
+Android Studio -> Sync Project with Gradle Files -> Clean Project -> Rebuild Project.

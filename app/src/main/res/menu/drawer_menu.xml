@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/nav_home"/>
+
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@drawable/ic_profile"
+            android:title="@string/nav_profile"/>
+
+        <item
+            android:id="@+id/nav_farm"
+            android:icon="@drawable/ic_farm"
+            android:title="@string/nav_farm"/>
+
+        <item
+            android:id="@+id/nav_disease"
+            android:icon="@drawable/ic_disease"
+            android:title="@string/nav_disease"/>
+
+        <item
+            android:id="@+id/nav_fertilizer"
+            android:icon="@drawable/ic_fertilizer"
+            android:title="@string/nav_fertilizer"/>
+
+        <item
+            android:id="@+id/nav_weather"
+            android:icon="@drawable/ic_weather"
+            android:title="@string/nav_weather"/>
+
+        <item
+            android:id="@+id/nav_market"
+            android:icon="@drawable/ic_market"
+            android:title="@string/nav_market"/>
+
+        <item
+            android:id="@+id/nav_ai_chat"
+            android:icon="@drawable/ic_chat"
+            android:title="@string/nav_ai_chat"/>
+
+        <item
+            android:id="@+id/nav_calendar"
+            android:icon="@drawable/ic_calendar"
+            android:title="@string/nav_calendar"/>
+
+        <item
+            android:id="@+id/nav_specialist"
+            android:icon="@drawable/ic_specialist"
+            android:title="@string/nav_specialist"/>
+
+        <item
+            android:id="@+id/nav_government"
+            android:icon="@drawable/ic_government"
+            android:title="@string/nav_government"/>
+
+        <item
+            android:id="@+id/nav_learning"
+            android:icon="@drawable/ic_learning"
+            android:title="@string/nav_learning"/>
+
+        <item
+            android:id="@+id/nav_profit"
+            android:icon="@drawable/ic_profit"
+            android:title="@string/nav_profit"/>
+
+        <item
+            android:id="@+id/nav_reminders"
+            android:icon="@drawable/ic_calendar"
+            android:title="@string/nav_reminders"/>
+
+        <item
+            android:id="@+id/nav_settings"
+            android:icon="@drawable/ic_settings"
+            android:title="@string/settings"/>
+
+    </group>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="@string/nav_logout"/>
+
+</menu>

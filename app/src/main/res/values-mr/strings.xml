@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">एआय शेतकरी सहाय्यक</string>
+    <string name="welcome">स्वागत आहे शेतकरी 👋</string>
+    <string name="subtitle">सर्वांसाठी स्मार्ट शेती</string>
+    <string name="search_hint">पीक शोधा...</string>
+    <string name="crop_disease">पीक रोग</string>
+    <string name="weather">हवामान</string>
+    <string name="market_price">बाजार भाव</string>
+    <string name="ai_chat">एआय चॅट</string>
+    <string name="settings">सेटिंग्ज</string>
+    <string name="history">रोग इतिहास</string>
+    <string name="choose_language">भाषा निवडा</string>
+    <string name="save">जतन करा</string>
+    <string name="nav_home">मुख्यपृष्ठ</string>
+    <string name="nav_profile">शेतकरी प्रोफाइल</string>
+    <string name="nav_farm">शेती व्यवस्थापन</string>
+    <string name="nav_disease">पीक रोग</string>
+    <string name="nav_fertilizer">एआय खत</string>
+    <string name="nav_weather">हवामान</string>
+    <string name="nav_market">बाजार भाव</string>
+    <string name="nav_ai_chat">एआय चॅट सहाय्यक</string>
+    <string name="nav_calendar">पीक दिनदर्शिका</string>
+    <string name="nav_specialist">पीक तज्ज्ञ</string>
+    <string name="nav_government">सरकारी योजना</string>
+    <string name="nav_learning">शिक्षण केंद्र</string>
+    <string name="nav_profit">नफा कॅल्क्युलेटर</string>
+    <string name="nav_reminders">शेती स्मरणपत्रे</string>
+    <string name="nav_logout">लॉगआउट</string>
+    <string name="nav_farms">शेती</string>
+    <string name="nav_scan">स्कॅन</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_profile_short">प्रोफाइल</string>
+    <string name="chat_title">एआय शेतकरी सहाय्यक</string>
+    <string name="chat_subtitle">पिके, हवामान, किडी आणि शेतीबद्दल विचारा</string>
+    <string name="chat_weather_advice">🌦️ हवामान सल्ला</string>
+    <string name="chat_crop_disease">🐛 पीक रोग</string>
+    <string name="chat_fertilizer">🌱 खत</string>
+    <string name="chat_market">💰 बाजार</string>
+    <string name="chat_input_hint">शेतीबद्दल काहीही विचारा...</string>
+    <string name="chat_voice_ready">एआय व्हॉइस तयार</string>
+</resources>

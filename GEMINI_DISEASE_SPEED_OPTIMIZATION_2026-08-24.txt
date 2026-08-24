@@ -1,0 +1,15 @@
+GEMINI DISEASE ANALYSIS SPEED OPTIMIZATION
+
+1. Gemini 3.7 Flash remains the disease-vision model.
+2. Added generationConfig.thinkingConfig.thinkingLevel = low.
+3. Removed temperature from the Gemini 3.7 Flash request because Gemini 3.x uses thinkingLevel and the legacy sampling parameters are deprecated.
+4. maxOutputTokens is now 320.
+5. Input image is resized to a maximum 768 px side.
+6. JPEG compression remains 68%.
+7. Disease prompt shortened and kept strict, farmer-friendly, plain-text output.
+8. Only one Gemini disease-image request is made by DiseaseActivity. The separate PlantImageValidator is not invoked.
+9. Local TFLite vegetation/disease fallback remains active when Gemini fails or returns an unusable result.
+10. Retry count remains at one retry with a short delay.
+11. No HTTP BODY logging is configured in RetrofitGeminiClient.
+
+Build note: a full Gradle build could not be run in this environment because the Gradle 8.10.2 wrapper distribution is not cached and network access to services.gradle.org is unavailable.

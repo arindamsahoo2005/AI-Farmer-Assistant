@@ -1,0 +1,11 @@
+DISEASE REPORT + HISTORY + HEADER FIX
+
+1. Disease analysis report is now saved to Room BEFORE the completed result is shown.
+2. Local TensorFlow Lite fallback results are also saved to history.
+3. History screen reloads every time it resumes, so the newest report appears immediately.
+4. Disease screen now uses the same protected 64dp module toolbar as the other screens.
+5. Disease History now uses the same protected 64dp module toolbar with back navigation.
+6. Removed the old oversized in-page disease header to prevent clipping/overlap with the status bar.
+7. Toolbar title uses localized disease_subtitle/history resources, so Hindi/Bengali/etc. follow the selected language.
+
+Build note: source/XML validation was completed in this environment, but a Gradle build could not be executed because the Gradle distribution/dependencies are not installed locally and network access is unavailable.

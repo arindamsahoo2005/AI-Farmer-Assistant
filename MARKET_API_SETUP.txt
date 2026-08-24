@@ -1,0 +1,17 @@
+AI FARMER ASSISTANT - MARKET API SETUP
+
+The Market module uses the Government of India Open Government Data (OGD) mandi-price resource:
+Resource ID: 9ef84268-d588-465a-a308-a864a43d0070
+Base URL: https://api.data.gov.in/
+
+1. Register/login at https://data.gov.in/
+2. Open the "Current Daily Price of Various Commodities from Various Markets (Mandi)" resource.
+3. Use its API section / Generate API Key option to obtain your own API key.
+4. In the extracted project's local.properties, add:
+
+DATA_GOV_API_KEY=YOUR_REAL_KEY_HERE
+
+5. Keep local.properties private. Do not commit or share the API key.
+6. In Android Studio, Sync Project with Gradle Files, then Run.
+
+The app now checks for a missing key before making the request, so it will not produce the confusing HTTP 400 "Authorization field missing" screen when the key has not been configured.

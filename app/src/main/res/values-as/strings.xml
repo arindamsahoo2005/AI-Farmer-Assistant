@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">এআই কৃষক সহায়ক</string>
+    <string name="welcome">স্বাগতম কৃষক 👋</string>
+    <string name="subtitle">সকলোৰে বাবে স্মাৰ্ট কৃষি</string>
+    <string name="search_hint">শস্য বিচাৰক...</string>
+    <string name="crop_disease">শস্যৰ ৰোগ</string>
+    <string name="weather">বতৰ</string>
+    <string name="market_price">বজাৰৰ মূল্য</string>
+    <string name="ai_chat">এআই চেট</string>
+    <string name="settings">ছেটিংছ</string>
+    <string name="history">ৰোগৰ ইতিহাস</string>
+    <string name="choose_language">ভাষা বাছক</string>
+    <string name="save">সংৰক্ষণ কৰক</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_profile">কৃষক প্ৰফাইল</string>
+    <string name="nav_farm">খেতি পৰিচালনা</string>
+    <string name="nav_disease">শস্যৰ ৰোগ</string>
+    <string name="nav_fertilizer">এআই সাৰ</string>
+    <string name="nav_weather">বতৰ</string>
+    <string name="nav_market">বজাৰৰ দাম</string>
+    <string name="nav_ai_chat">এআই চেট সহায়ক</string>
+    <string name="nav_calendar">শস্য কেলেণ্ডাৰ</string>
+    <string name="nav_specialist">শস্য বিশেষজ্ঞ</string>
+    <string name="nav_government">চৰকাৰী আঁচনি</string>
+    <string name="nav_learning">শিক্ষা কেন্দ্ৰ</string>
+    <string name="nav_profit">লাভ কেলকুলেটৰ</string>
+    <string name="nav_reminders">খেতিৰ সোঁৱৰণী</string>
+    <string name="nav_logout">লগআউট</string>
+    <string name="nav_farms">খেতি</string>
+    <string name="nav_scan">স্কেন</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_profile_short">প্ৰফাইল</string>
+    <string name="chat_title">এআই কৃষক সহায়ক</string>
+    <string name="chat_subtitle">শস্য, বতৰ, পোক-পৰুৱা আৰু কৃষিৰ বিষয়ে সোধক</string>
+    <string name="chat_weather_advice">🌦️ বতৰৰ পৰামৰ্শ</string>
+    <string name="chat_crop_disease">🐛 শস্যৰ ৰোগ</string>
+    <string name="chat_fertilizer">🌱 সাৰ</string>
+    <string name="chat_market">💰 বজাৰ</string>
+    <string name="chat_input_hint">কৃষিৰ বিষয়ে যিকোনো কথা সোধক...</string>
+    <string name="chat_voice_ready">এআই ভইচ প্ৰস্তুত</string>
+</resources>

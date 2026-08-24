@@ -1,0 +1,10 @@
+AUTOMATIC NETWORK NOTIFICATION FIX
+
+- NetworkNotificationScheduler now waits for an actual network connection instead of using an offline override deadline.
+- A persisted JobScheduler job runs automatically when Wi-Fi/mobile data becomes available, even if the app UI is not open.
+- The job is also scheduled after boot/time changes.
+- Existing once-per-day guard prevents notification spam.
+- General Firebase/app notifications now use a HIGH importance channel.
+- All notification channels are PUBLIC on the lock screen and visible in the notification center.
+- Channel schema migration was bumped so older low-importance channels are recreated.
+- Android 13+ still requires POST_NOTIFICATIONS permission. If the user disabled notifications or a channel in Android Settings, Android will continue to block them.

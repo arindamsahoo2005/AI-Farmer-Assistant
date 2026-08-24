@@ -1,0 +1,33 @@
+AI FARMER ASSISTANT - UI / SEARCH / NOTIFICATION FIXES
+Date: 2026-08-24
+
+FIXED
+1. Home bottom navigation is now a floating rounded frosted-glass style bar.
+2. Bottom navigation is no longer attached to the bottom edge.
+3. Extra bottom padding keeps home cards from being hidden behind the floating bar.
+4. Home modules now have subtle individual glass/tinted surfaces in light and dark mode.
+5. Drawer uses Day/Night colors instead of a forced white background.
+6. Government Schemes page no longer leaves two blank filter/spinner controls at the bottom.
+7. Government Schemes cards use explicit Day/Night text and surface colors.
+8. Government Schemes search text/hint is forced to readable Day/Night colors.
+9. Home search now indexes all major modules: Weather, Crop Disease, Market Price,
+   AI Chat, Farm Management, Crop Calendar, Profile, Farm Reminders, AI Fertilizer,
+   Smart Mandi, Crop Specialist, Government Schemes, AI Eligibility, Learning Center,
+   Profit Calculator, Settings, Farms and History.
+10. Removed the fake hard-coded notification badge value of 3.
+11. NotificationStore schema migration clears stale/test notifications from older builds,
+    so the bell badge starts at 0 when there are no current notifications.
+12. Existing automatic notification scheduling/boot receivers are preserved.
+13. XML resources were validated: no malformed XML, invalid literal color lengths, or duplicate
+    xmlns:app declarations were found after these changes.
+
+BUILD NOTE
+The source was structurally/resource validated in this environment. A full Gradle build could
+not be executed here because the Gradle 8.10.2 distribution is not cached and this environment
+has no network access to download it. Open the project in Android Studio and use Clean Project
+then Rebuild Project.
+
+7. Replaced frosted/liquid-glass gradients with solid opaque colours.
+8. Home modules use solid coloured surfaces in light and dark mode.
+9. Bottom navigation remains floating with rounded corners, but is now opaque/solid rather than translucent.
+10. Search field uses a solid surface colour.

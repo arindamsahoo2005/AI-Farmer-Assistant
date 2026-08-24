@@ -1,0 +1,36 @@
+AI FARMER ASSISTANT - FINAL FIXES
+
+1. FARM REMINDERS / NOTIFICATIONS
+- Added a dedicated high-importance "Farm Reminders" notification channel.
+- Reminder notifications are public on the lock screen, high priority, and use vibration/default alert settings.
+- Uses exact-and-idle alarms when Android allows exact alarms, with a reliable idle-safe fallback otherwise.
+- Reminders are rescheduled after reboot, system time changes, and timezone changes.
+- Notification permission is requested from the Farm Reminders screen as well as Home.
+- A reminder is always saved into the in-app Notification Center when it fires, even if Android notification permission is denied.
+- Home notification badge refreshes automatically.
+
+2. DARK MODE
+- Government Schemes, Learning Center, and AI Eligibility screens now use theme-aware colors.
+- Scheme cards, headings, status text, backgrounds, and borders are readable in both light and dark mode.
+
+3. SDK
+- local.properties is configured for the Windows account used by the project.
+- FIX_SDK_LOCATION.bat can recreate local.properties automatically from %LOCALAPPDATA%\\Android\\Sdk if the SDK is installed elsewhere.
+
+IMPORTANT
+- Android notification permission must be allowed for lock-screen/system notifications.
+- Samsung/Android battery optimization can still delay alarms if the app is heavily restricted. Do not put AI Farmer Assistant into Deep Sleep if exact reminder timing is important.
+
+Compile fix: replaced invalid Intent.ACTION_TIME_SET references with the Android SDK's Intent.ACTION_TIME_CHANGED in NotificationReceiver and ReminderReceiver. Android's TIME_SET broadcast action is represented by ACTION_TIME_CHANGED; the manifest's android.intent.action.TIME_SET remains valid.
+
+HOME MODULE COLOR + BOTTOM NAV FIX (2026-08-24)
+- Replaced dull home module colors with stronger solid light/dark palette.
+- Added theme-aware home_icon and home_title colors for better readability.
+- Replaced hardcoded secondary gray text in home modules with theme-aware app_text_secondary.
+- Removed bottom navigation bottom margin so the navigation bar is attached directly to the bottom edge.
+- Kept the rounded floating/capsule shape and side margins; it is now solid, not liquid/frosted glass.
+- XML resources were parsed successfully after the changes.
+- Gradle build could not be executed in this environment because the Gradle distribution was not cached and external network access is unavailable. Build in Android Studio with Clean/Rebuild.
+
+
+AAPT FIX (2026-08-24): Removed BottomNavigationView itemActiveIndicatorEnabled XML attribute and Java setter for compatibility with Material versions where that attribute is unavailable. The app already uses a custom active pill, so behavior is preserved.
